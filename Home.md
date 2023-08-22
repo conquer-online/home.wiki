@@ -14,7 +14,7 @@ Apart from the main sections, you can find indexes for commonly searched categor
 
 ## How to contribute
 
-To contribute to the wiki, request access and leave a message to Spirited on [Cooldown](https://cooldown.dev/spirited-u2/) or [Elitepvpers](https://www.elitepvpers.com/forum/members/3645937-spirited.html). Once given access, you may create new pages using the sidebar navigation or by cloning the repository.
+To contribute to the wiki, request access and leave a message to Spirited or CptSky on [Cooldown](https://cooldown.dev/spirited-u2/) or [Elitepvpers](https://www.elitepvpers.com/forum/members/3645937-spirited.html). Once given access, you may create new pages using the sidebar navigation or by cloning the repository.
 
 ## Verification
 
