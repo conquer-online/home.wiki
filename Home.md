@@ -11,7 +11,7 @@ To participate in this collaborative effort to document Conquer Online developme
 Statuses are used to indicate how reliable a page is / what the source of information is:
 
 * ❓ **Unverified**: The source of information is unknown or cannot be verified.
-* ❔ **Observed**: Information was confirmed by observing the behavior in the client only.
+* ☑️ **Observed**: Information was confirmed by observing the behavior in the client only.
 * ✅ **Verified (Client)**: Information was confirmed by reverse engineering the client.
 * ✅ **Verified (Server)**: Information was confirmed by reverse engineering the leaked server binaries.
 * ✅ **Verified (Source)**: Information was confirmed by reading leaked source code from TQ (Soul).
