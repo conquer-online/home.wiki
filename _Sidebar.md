@@ -3,8 +3,8 @@
 <details>
   <summary><a href="packets">Packets</a></summary>
 
-  ####
-  * Placeholder
+  * MsgRegister
+  * MsgTalk
 </details>
 
 
