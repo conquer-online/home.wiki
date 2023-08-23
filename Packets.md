@@ -19,5 +19,5 @@ The navigation menu below links packet type identifiers to packet definitions.
 
 | Type | Name | Abstract |
 | ---- | ---- | -------- |
-| 1001 | [MsgRegister](MsgRegister) | New character creation |
-| 1004 | [MsgTalk](MsgTalk) | Chat messages and system messages |
+| 1001 | [MsgRegister](Packets/MsgRegister) | New character creation |
+| 1004 | [MsgTalk](Packets/MsgTalk) | Chat messages and system messages |
