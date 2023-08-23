@@ -1,8 +1,5 @@
 ## Navigation
 
-> [!NOTE]
-> Highlights information that users should take into account, even when skimming.
-
 <b><a href="home">Home</a></b>
 
 <details>
