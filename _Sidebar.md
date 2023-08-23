@@ -1,7 +1,7 @@
 ### Navigation
 
 <details>
-  <summary><h4><a href="packets">Packets</a></h4></summary>
+  <summary><h3><a href="packets">Packets</a></h3></summary>
    
   * MsgRegister
   * MsgTalk
