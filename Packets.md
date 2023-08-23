@@ -13,6 +13,6 @@ The table below defines TQ's packet header. The header is written to all packets
 
 The packet footer in Conquer Online was added in patch 5018. The footer contains an 8-byte string identifying the sender of the packet. If the client sent the packet, the footer would be "TQClient"; else, it would be "TQServer".
 
-## Packet Types
+## Types
 
 Placeholder
