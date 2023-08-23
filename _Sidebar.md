@@ -1,15 +1,15 @@
 ## Navigation
 
-<h3><a href="home">Home</a></h3>
+<b><a href="home">Home</a></b>
 
 <details>
-  <summary><h3><a href="constants">Constants</a></h3></summary>
+  <summary><b><a href="constants">Constants</a></b></summary>
    
   * Placeholder
 </details>
 
 <details>
-  <summary><h3><a href="packets">Packets</a></h3></summary>
+  <summary><b><a href="packets">Packets</a></b></summary>
    
   * MsgRegister
   * MsgTalk
