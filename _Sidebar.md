@@ -23,8 +23,8 @@
 <details>
   <summary><b><a href="packets">Packets</a></b></summary><br />
    
-  * MsgRegister
-  * MsgTalk
+  * [MsgRegister](Packets:-MsgRegister)
+  * [MsgTalk](Packets:-MsgTalk)
 </details>
 
 <details>
