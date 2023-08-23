@@ -15,4 +15,8 @@ The packet footer in Conquer Online was added in patch 5018. The footer contains
 
 ## Types
 
-Placeholder
+The navigation menu below links packet type identifiers to packet definitions.
+
+| Type | Name | Abstract |
+| ---- | ---- | -------- |
+| 1001 | MsgRegister | Character creation |
