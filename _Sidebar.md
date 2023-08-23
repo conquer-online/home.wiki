@@ -1,6 +1,13 @@
 ## Navigation
 
 <h3><a href="home">Home</a></h3>
+
+<details>
+  <summary><h3><a href="constants">Constants</a></h3></summary>
+   
+  * Placeholder
+</details>
+
 <details>
   <summary><h3><a href="packets">Packets</a></h3></summary>
    
@@ -9,7 +16,6 @@
 </details>
 
 
-* [Home](Home)
 * [Constants](Constants)
 * [Entities](Entities)
 * [Files](Files)
