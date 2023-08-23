@@ -1,7 +1,6 @@
 ## Navigation
 
 <h3><a href="home">Home</a></h3>
-
 <details>
   <summary><h3><a href="packets">Packets</a></h3></summary>
    
