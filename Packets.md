@@ -19,4 +19,4 @@ The navigation menu below links packet type identifiers to packet definitions.
 
 | Type | Name | Abstract |
 | ---- | ---- | -------- |
-| 1001 | [MsgRegister](/Packets/MsgRegister) | Character creation |
+| 1001 | [MsgRegister](Packets/MsgRegister) | Character creation |
