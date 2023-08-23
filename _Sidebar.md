@@ -1,5 +1,8 @@
 ## Navigation
 
+> **Note**
+> This is a note
+
 <b><a href="home">Home</a></b>
 
 <details>
