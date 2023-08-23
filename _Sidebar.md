@@ -3,7 +3,7 @@
 <b><a href="home">Home</a></b>
 
 <details>
-  <summary><b><a href="constants">Constants</a></b></summary>
+  <summary><b><a href="constants">Constants</a></b></summary><br />
    
   * Placeholder
 </details>
