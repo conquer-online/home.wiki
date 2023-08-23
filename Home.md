@@ -6,6 +6,11 @@ To participate in this collaborative effort to document Conquer Online developme
 * Authors must respect each other, and not engage in personal attacks.
 * Authors must not publish pirated programs.
 
+## Navigation
+
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
+
 ## Verification
 
 Statuses are used to indicate how reliable a page is / what the source of information is:
